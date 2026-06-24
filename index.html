@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Acadêmico SENAC 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <aside class="sidebar">
+            <div class="logo-container">
+                <img src="https://logodownload.org/wp-content/uploads/2014/10/senac-logo-2.png" alt="Logo SENAC" class="senac-logo">
+            </div>
+            <div class="sidebar-info">
+                <h1>Painel Calendário Acadêmico</h1>
+                <p>Monitoramento EAD 2026</p>
+            </div>
+            
+            <div class="pdf-container">
+                <a href="calendario_20261.pdf" target="_blank" class="btn-pdf">
+                    <svg class="pdf-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 16V4M12 16L8 12M12 16L16 12M4 20H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Dados Origem PDF
+                </a>
+            </div>
+            
+            <div class="legend-box">
+                <p class="legend-title">Categorias</p>
+                <span class="legend-item"><span class="dot academic-dot"></span> Acadêmico</span>
+                <span class="legend-item"><span class="dot delivery-dot"></span> Entregas</span>
+                <span class="legend-item"><span class="dot exam-dot"></span> Provas</span>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <section class="metrics-grid">
+                <div class="metric-card">
+                    <h3>Total de Prazos</h3>
+                    <p id="count-total">0</p>
+                </div>
+                <div class="metric-card urgent-metric">
+                    <h3>Atenção (Prazos até 10 dias a vencer)</h3>
+                    <p id="count-urgent">0</p>
+                </div>
+                <div class="metric-card success-metric">
+                    <h3>Concluídos</h3>
+                    <p id="count-done">0</p>
+                </div>
+            </section>
+
+            <section id="calendar-container" class="events-grid">
+                </section>
+        </main>
+    </div>
+
+    <script src="dados.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
